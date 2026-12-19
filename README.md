@@ -3,9 +3,9 @@
 Чат на WebSocket: сервер на ASP.NET Core (розгортається на Render) і консольний клієнт.
 Повідомлення, яке надсилає один клієнт, сервер розсилає всім іншим підключеним клієнтам.
 
-**Сайт (сервер на Render):** https://ВСТАВТЕ-ПОСИЛАННЯ.onrender.com
+**Сайт (сервер на Render):** https://chat-3x4g.onrender.com
 
-Адреса WebSocket для клієнта: `wss://ВСТАВТЕ-ПОСИЛАННЯ.onrender.com/ws`
+Адреса WebSocket для клієнта: `wss://chat-3x4g.onrender.com/ws`
 
 ## Структура
 
@@ -30,7 +30,7 @@
 
 ```
 cd Client
-dotnet run -- Vlad wss://ВСТАВТЕ-ПОСИЛАННЯ.onrender.com/ws
+dotnet run -- Vlad wss://chat-3x4g.onrender.com/ws
 ```
 
 Перший аргумент - ім'я, другий - адреса сервера (за замовчуванням `ws://localhost:10000/ws`).
